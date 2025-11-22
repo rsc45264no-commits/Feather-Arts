@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Feather Arts | Design & Printing Works</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+        content="Feather Arts - Photo Frames, Mug Printing, T-Shirt Printing and all gift item printing works in Kuyavarpalayam, Puducherry." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #fbbf24;
+      --primary-dark: #f59e0b;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --bg: #020617;
+      --surface: #0b1120;
+      --card: #020617;
+      --text: #f9fafb;
+      --muted: #9ca3af;
+      --danger: #ef4444;
+      --radius-xl: 26px;
+      --shadow-soft: 0 22px 45px rgba(15, 23, 42, 0.65);
+      --shadow-light: 0 12px 28px rgba(15, 23, 42, 0.5);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, #1e293b 0, #020617 46%),
+        radial-gradient(circle at bottom right, #0f172a 0, #020617 45%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* ---------- LAYOUT ---------- */
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(20px);
+      background: linear-gradient(to bottom, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.85));
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-circle {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 20%, #fef3c7 0, #facc15 45%, #f97316 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #1f2937;
+      box-shadow: 0 10px 25px rgba(250, 204, 21, 0.6);
+    }
+
+    .brand-text-main {
+      font-family: "Pacifico", cursive;
+      font-size: 1.35rem;
+      color: var(--primary);
+      letter-spacing: 0.02em;
+    }
+
+    .brand-sub-sm {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: -2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      padding: 4px 8px;
+      border-radius: 999px;
+      transition: 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      background: rgba(148, 163, 184, 0.16);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 9px 18px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #111827;
+      box-shadow: 0 12px 30px rgba(251, 191, 36, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 36px rgba(251, 191, 36, 0.55);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid rgba(148, 163, 184, 0.5);
+    }
+
+    .btn-ghost:hover {
+      color: var(--text);
+      background: rgba(15, 23, 42, 0.8);
+      border-color: rgba(148, 163, 184, 0.9);
+    }
+
+    .nav-phone {
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-phone span {
+      font-weight: 500;
+      color: var(--primary);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      border: 0;
+      background: none;
+      color: var(--text);
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links,
+      .nav-cta {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: block;
+      }
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      padding: 10px 0 14px;
+      font-size: 0.9rem;
+    }
+
+    .mobile-menu a {
+      padding: 6px 0;
+      color: var(--muted);
+    }
+
+    .mobile-menu .btn {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    /* ---------- HERO ---------- */
+
+    .hero {
+      padding: 40px 0 30px;
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding: 58px 0 40px;
+      }
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .hero-badge span {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.32);
+    }
+
+    .hero-title {
+      font-size: clamp(1.9rem, 2.6vw, 2.6rem);
+      font-weight: 600;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .hero-title span {
+      font-family: "Pacifico", cursive;
+      color: var(--primary);
+      font-size: 1.1em;
+    }
+
+    .hero-sub {
+      font-size: 0.96rem;
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 18px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .hero-stat-item span {
+      display: block;
+      font-weight: 600;
+      color: var(--primary);
+      font-size: 1.05rem;
+    }
+
+    /* Hero Preview Card */
+
+    .hero-preview-card {
+      background: radial-gradient(circle at top left, rgba(251, 191, 36, 0.09) 0, #020617 55%);
+      border-radius: var(--radius-xl);
+      padding: 22px 22px 18px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-preview-tag {
+      position: absolute;
+      right: 20px;
+      top: 18px;
+      font-size: 0.7rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.9);
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+    }
+
+    .hero-preview-header {
+      margin-bottom: 14px;
+    }
+
+    .hero-preview-logo {
+      font-family: "Pacifico", cursive;
+      font-size: 1.4rem;
+      color: var(--primary);
+    }
+
+    .hero-preview-sub {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .hero-preview-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+      font-size: 0.75rem;
+    }
+
+    .hero-preview-pill {
+      border-radius: 12px;
+      padding: 8px 9px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .hero-preview-pill span {
+      font-size: 0.68rem;
+      color: var(--muted);
+    }
+
+    .hero-preview-pill strong {
+      font-size: 0.78rem;
+    }
+
+    .hero-preview-footer {
+      margin-top: 12px;
+      font-size: 0.73rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-top: 1px dashed rgba(148, 163, 184, 0.4);
+      padding-top: 8px;
+    }
+
+    .hero-preview-footer span.highlight {
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    /* ---------- SECTION BASE ---------- */
+
+    section {
+      padding: 26px 0;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      margin-bottom: 4px;
+    }
+
+    .section-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+      max-width: 420px;
+    }
+
+    /* ---------- SERVICES GRID ---------- */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 1000px) {
+      .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 540px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .service-card {
+      background: radial-gradient(circle at top left, rgba(251, 191, 36, 0.13), rgba(15, 23, 42, 0.98));
+      border-radius: 20px;
+      padding: 14px 14px 12px;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      box-shadow: var(--shadow-light);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, border 0.12s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.85);
+      border-color: rgba(251, 191, 36, 0.7);
+    }
+
+    .service-tag {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 0.16em;
+    }
+
+    .service-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .service-desc {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .service-meta {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .service-meta strong {
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    .service-chip {
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+    }
+
+    /* ---------- ORDER STEPS ---------- */
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 540px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .step-card {
+      border-radius: 18px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      padding: 13px 13px 11px;
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .step-number {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    .step-title {
+      font-weight: 600;
+      font-size: 0.86rem;
+    }
+
+    .step-desc {
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    /* ---------- ORDER FORM ---------- */
+
+    .order-section {
+      padding-bottom: 40px;
+    }
+
+    .order-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 24px;
+      align-items: flex-start;
+    }
+
+    @media (max-width: 960px) {
+      .order-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .order-form-card {
+      background: radial-gradient(circle at top left, rgba(37, 99, 235, 0.16), rgba(15, 23, 42, 1));
+      border-radius: var(--radius-xl);
+      padding: 20px 18px 16px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .order-form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 14px;
+    }
+
+    @media (max-width: 640px) {
+      .order-form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.8rem;
+    }
+
+    .field label {
+      color: var(--muted);
+    }
+
+    .required {
+      color: var(--primary);
+      margin-left: 4px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    input[type="number"],
+    input[type="date"],
+    select,
+    textarea {
+      background: rgba(15, 23, 42, 0.95);
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.55);
+      padding: 8px 10px;
+      font-size: 0.82rem;
+      color: var(--text);
+      outline: none;
+      transition: border 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      font-family: inherit;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: rgba(148, 163, 184, 0.7);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 70px;
+      max-height: 160px;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.6);
+      background: #020617;
+    }
+
+    .field-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .field-inline label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      color: var(--muted);
+    }
+
+    .field-inline input[type="radio"],
+    .field-inline input[type="checkbox"] {
+      accent-color: var(--primary);
+    }
+
+    .form-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .error-text {
+      color: var(--danger);
+      font-size: 0.75rem;
+      margin-top: 4px;
+      display: none;
+    }
+
+    .error-visible {
+      display: block;
+    }
+
+    .order-summary-card {
+      background: rgba(15, 23, 42, 0.92);
+      border-radius: var(--radius-xl);
+      padding: 16px 14px 12px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      box-shadow: var(--shadow-light);
+      font-size: 0.8rem;
+    }
+
+    .order-summary-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .order-summary-title {
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .order-summary-chip {
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.12);
+      color: #bbf7d0;
+      border: 1px solid rgba(52, 211, 153, 0.6);
+    }
+
+    .order-summary-body {
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.95);
+      padding: 10px 11px;
+      border: 1px dashed rgba(148, 163, 184, 0.5);
+      min-height: 90px;
+      white-space: pre-wrap;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    .order-summary-placeholder {
+      color: rgba(148, 163, 184, 0.7);
+    }
+
+    .order-help {
+      margin-top: 10px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .order-help strong {
+      color: var(--primary);
+    }
+
+    .whatsapp-cta {
+      margin-top: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.8rem;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.14);
+      border: 1px dashed rgba(34, 197, 94, 0.6);
+      color: #bbf7d0;
+    }
+
+    .whatsapp-cta span {
+      font-size: 1rem;
+    }
+
+    /* ---------- CONTACT / FOOTER ---------- */
+
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      padding: 14px 0 10px;
+      margin-top: 16px;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .footer-contact {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .footer-contact span.label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: rgba(148, 163, 184, 0.9);
+    }
+
+    .footer-contact a {
+      color: var(--primary);
+    }
+
+    .footer-right {
+      text-align: right;
+    }
+
+    @media (max-width: 640px) {
+      .footer-right {
+        text-align: left;
+      }
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 50;
+    }
+
+    .floating-whatsapp button {
+      border-radius: 999px;
+      padding: 10px 14px;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #22c55e;
+      color: #052e16;
+      font-size: 0.84rem;
+      font-weight: 600;
+      box-shadow: 0 18px 40px rgba(34, 197, 94, 0.6);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+    }
+
+    .floating-whatsapp button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 24px 50px rgba(34, 197, 94, 0.75);
+      filter: brightness(1.03);
+    }
+
+    .floating-whatsapp button span {
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav class="nav">
+      <div class="logo-wrap">
+        <div class="logo-circle">F</div>
+        <div>
+          <div class="brand-text-main">Feather Arts</div>
+          <div class="brand-sub-sm">All Kinds of Design &amp; Printing Works</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#order">Place Order</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <div class="nav-phone">
+          📞 <span>+91 63839 86061</span>
+        </div>
+        <button class="btn btn-primary" onclick="scrollToOrder()">Order Now</button>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services" onclick="toggleMobileMenu()">Services</a>
+      <a href="#order" onclick="toggleMobileMenu()">Place Order</a>
+      <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+      <button class="btn btn-primary" onclick="scrollToOrder(); toggleMobileMenu()">Order on WhatsApp</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-badge">
+            <span></span>
+            Hard Work Never Fails – Kuyavarpalayam, Puducherry
+          </div>
+          <h1 class="hero-title">
+            Make your special moments unforgettable with <span>Feather Arts</span>.
+          </h1>
+          <p class="hero-sub">
+            Custom photo frames, mug &amp; t-shirt printing and all your gift needs – neatly designed,
+            printed and delivered with care.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="scrollToOrder()">Place an Order</button>
+            <button class="btn btn-ghost" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+              View Services
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat-item">
+              <span>3000+</span>
+              Frames &amp; Gifts Delivered
+            </div>
+            <div class="hero-stat-item">
+              <span>Same-day</span>
+              Express Photo Printing*
+            </div>
+            <div class="hero-stat-item">
+              <span>Custom</span>
+              Design Support for Events
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero preview card -->
+        <div class="hero-preview-card" aria-hidden="true">
+          <div class="hero-preview-tag">
+            🪪 Online Order Card
+          </div>
+          <div class="hero-preview-header">
+            <div class="hero-preview-logo">Feather Arts</div>
+            <div class="hero-preview-sub">Photo Frames • Mug Printing • T-Shirts • Gifts</div>
+          </div>
+          <div class="hero-preview-grid">
+            <div class="hero-preview-pill">
+              <span>Customer Name</span>
+              <strong>Kumar, 4 Photo Frames</strong>
+            </div>
+            <div class="hero-preview-pill">
+              <span>Delivery</span>
+              <strong>Pickup – Today 7:30 PM</strong>
+            </div>
+            <div class="hero-preview-pill">
+              <span>Service</span>
+              <strong>Collage Frame + Mug Set</strong>
+            </div>
+            <div class="hero-preview-pill">
+              <span>Status</span>
+              <strong>✅ Confirmed on WhatsApp</strong>
+            </div>
+          </div>
+          <div class="hero-preview-footer">
+            <div>
+              <span class="highlight">Hard Work Never Fails</span><br/>
+              Kuyavarpalayam • Puducherry – 605 013
+            </div>
+            <div>
+              📞 +91 63839 86061<br/>
+              📧 featherarts28@gmail.com
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Services</div>
+          <h2 class="section-title">What we can create for you</h2>
+        </div>
+        <p class="section-sub">
+          From simple photo prints to full event branding – choose a service and mention details in the order form.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card" data-service="Photo Frame">
+          <div class="service-tag">Frames</div>
+          <div class="service-name">Custom Photo Frames</div>
+          <p class="service-desc">
+            Single, collage, couple &amp; family frames in multiple sizes, MDF / Acrylic / Crystal.
+          </p>
+          <div class="service-meta">
+            <span><strong>Popular</strong> for gifts</span>
+            <span class="service-chip">Frame • Wall decor</span>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Mug Printing">
+          <div class="service-tag">Mugs</div>
+          <div class="service-name">Photo Mug Printing</div>
+          <p class="service-desc">
+            Magic, colour and white mugs with your photos, names and messages.
+          </p>
+          <div class="service-meta">
+            <span><strong>Best-seller</strong> birthday gift</span>
+            <span class="service-chip">Single piece OK</span>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="T-Shirt Printing">
+          <div class="service-tag">Apparel</div>
+          <div class="service-name">T-Shirt &amp; Jersey Printing</div>
+          <p class="service-desc">
+            Custom designs for teams, college events, farewell and birthday parties.
+          </p>
+          <div class="service-meta">
+            <span><strong>Bulk</strong> &amp; single orders</span>
+            <span class="service-chip">DTF / Vinyl</span>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Visiting Card &amp; Stationery">
+          <div class="service-tag">Business</div>
+          <div class="service-name">Visiting Cards &amp; Bill Books</div>
+          <p class="service-desc">
+            Offset &amp; digital cards, letterheads, envelopes, stickers, rubber stamps and more.
+          </p>
+          <div class="service-meta">
+            <span><strong>Perfect</strong> for shops</span>
+            <span class="service-chip">Branding</span>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Flex &amp; Banner Printing">
+          <div class="service-tag">Outdoor</div>
+          <div class="service-name">Flex &amp; Banner Printing</div>
+          <p class="service-desc">
+            Event backdrops, vinyl stickers, one-way vision and road-side banners.
+          </p>
+          <div class="service-meta">
+            <span><strong>Large</strong> formats</span>
+            <span class="service-chip">Events</span>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Acrylic &amp; Crystal Gifts">
+          <div class="service-tag">Premium</div>
+          <div class="service-name">Acrylic &amp; Crystal Gifts</div>
+          <p class="service-desc">
+            Name plates, awards, shields and LED base crystal photo gifts.
+          </p>
+          <div class="service-meta">
+            <span><strong>Elegant</strong> finishes</span>
+            <span class="service-chip">Corporate / Personal</span>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Invitation &amp; Event Design">
+          <div class="service-tag">Events</div>
+          <div class="service-name">Invitation Cards &amp; Design</div>
+          <p class="service-desc">
+            Wedding, birthday and corporate invites with custom design support.
+          </p>
+          <div class="service-meta">
+            <span><strong>Theme</strong> based design</span>
+            <span class="service-chip">Print + Digital</span>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Other Custom Printing">
+          <div class="service-tag">Custom</div>
+          <div class="service-name">Any Custom Printing</div>
+          <p class="service-desc">
+            Not in the list? Mention your idea – gifts, frames, branding – we’ll guide you.
+          </p>
+          <div class="service-meta">
+            <span><strong>Talk</strong> to us</span>
+            <span class="service-chip">Custom idea</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER PROCESS -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">How it works</div>
+          <h2 class="section-title">Simple 4-step ordering</h2>
+        </div>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-title">Fill the order form</div>
+          <p class="step-desc">
+            Enter your contact details, choose service and quantity. Add notes like size, theme, etc.
+          </p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-title">Send via WhatsApp</div>
+          <p class="step-desc">
+            On submit we’ll open WhatsApp with full order summary ready – you just press send.
+          </p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-title">Confirm design &amp; payment</div>
+          <p class="step-desc">
+            We’ll reply with price, sample design (if needed) and confirm the delivery or pickup time.
+          </p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <div class="step-title">Pickup or doorstep delivery</div>
+          <p class="step-desc">
+            Collect from our shop or choose delivery (extra charge) inside Puducherry limits.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER FORM -->
+  <section id="order" class="order-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Place Order</div>
+          <h2 class="section-title">Tell us what you want to print</h2>
+        </div>
+        <p class="section-sub">
+          Fill this form &amp; submit – your order details will open in WhatsApp with Feather Arts number.
+        </p>
+      </div>
+
+      <div class="order-layout">
+        <!-- FORM -->
+        <form class="order-form-card" id="orderForm">
+          <div class="order-form-grid">
+            <div class="field">
+              <label for="name">Full Name<span class="required">*</span></label>
+              <input id="name" name="name" type="text" placeholder="Ex: Karthik S" required />
+              <div class="error-text" id="nameError">Please enter your name.</div>
+            </div>
+
+            <div class="field">
+              <label for="phone">WhatsApp / Phone Number<span class="required">*</span></label>
+              <input id="phone" name="phone" type="tel" placeholder="Ex: 98765 43210" required />
+              <div class="error-text" id="phoneError">Please enter a valid phone number (10 digits).</div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email (optional)</label>
+              <input id="email" name="email" type="email" placeholder="Ex: you@example.com" />
+            </div>
+
+            <div class="field">
+              <label>Preferred Contact</label>
+              <div class="field-inline">
+                <label><input type="radio" name="contactPref" value="WhatsApp" checked /> WhatsApp</label>
+                <label><input type="radio" name="contactPref" value="Call" /> Call</label>
+                <label><input type="radio" name="contactPref" value="Email" /> Email</label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="service">Service Type<span class="required">*</span></label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option>Photo Frame</option>
+                <option>Mug Printing</option>
+                <option>T-Shirt Printing</option>
+                <option>Visiting Card / Stationery</option>
+                <option>Flex / Banner</option>
+                <option>Acrylic / Crystal Gift</option>
+                <option>Invitation / Event Design</option>
+                <option>Other Custom Printing</option>
+              </select>
+              <div class="error-text" id="serviceError">Please select a service.</div>
+            </div>
+
+            <div class="field">
+              <label for="quantity">Quantity<span class="required">*</span></label>
+              <input id="quantity" name="quantity" type="number" min="1" placeholder="Ex: 2" required />
+              <div class="error-text" id="quantityError">Please enter a valid quantity.</div>
+            </div>
+
+            <div class="field">
+              <label for="size">Size / Variant</label>
+              <input id="size" name="size" type="text" placeholder="Ex: A3 frame, 11oz white mug, XL t-shirt…" />
+            </div>
+
+            <div class="field">
+              <label for="deadline">When do you need it?</label>
+              <input id="deadline" name="deadline" type="date" />
+            </div>
+
+            <div class="field">
+              <label>Delivery Option</label>
+              <div class="field-inline">
+                <label><input type="radio" name="delivery" value="Pickup at shop" checked /> Pickup at shop</label>
+                <label><input type="radio" name="delivery" value="Home delivery (inside Puducherry)" /> Home delivery</label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="address">Delivery Address (if delivery)</label>
+              <textarea id="address" name="address" placeholder="Door No, Street, Area, City, Pincode"></textarea>
+            </div>
+
+            <div class="field" style="grid-column: 1 / -1;">
+              <label for="design">Design Details / Text to Print<span class="required">*</span></label>
+              <textarea id="design" name="design"
+                        placeholder="Write what to print: names, messages, colours, theme, photo count etc."
+                        required></textarea>
+              <div class="error-text" id="designError">Please describe your design / text to print.</div>
+            </div>
+
+            <div class="field" style="grid-column: 1 / -1;">
+              <label for="files">Photo files or reference link (optional)</label>
+              <input id="files" name="files" type="text"
+                     placeholder="Ex: I will send photos on WhatsApp / Google Drive link / Instagram reference" />
+            </div>
+
+            <div class="field" style="grid-column: 1 / -1;">
+              <label class="field-inline">
+                <input type="checkbox" id="terms" />
+                <span>I confirm my details are correct and understand prices will be shared on WhatsApp.</span>
+              </label>
+              <div class="error-text" id="termsError">Please confirm before submitting.</div>
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <div>
+              <button type="submit" class="btn btn-primary">
+                Submit &amp; Open WhatsApp
+              </button>
+              <button type="button" class="btn btn-ghost" onclick="document.getElementById('orderForm').reset(); updateSummary();">
+                Clear form
+              </button>
+            </div>
+            <div>
+              <span style="color: var(--primary);">Note:</span> No payment taken on this form. You pay only after we confirm on WhatsApp.
+            </div>
+          </div>
+        </form>
+
+        <!-- SUMMARY / SIDE PANEL -->
+        <aside class="order-summary-card">
+          <div class="order-summary-header">
+            <div>
+              <div class="order-summary-title">Order Preview</div>
+              <div style="font-size:0.76rem;color:var(--muted);">
+                This is what we’ll send to <span style="color:var(--primary);">Feather Arts</span> on WhatsApp.
+              </div>
+            </div>
+            <div class="order-summary-chip">Auto-generated text</div>
+          </div>
+
+          <div id="summaryBox" class="order-summary-body">
+            <span class="order-summary-placeholder">
+              Fill the form on the left to see your order summary here.
+            </span>
+          </div>
+
+          <div class="order-help">
+            👩‍🎨 <strong>Tip:</strong> Try to mention size, colour theme and any sample reference (Insta / Pinterest) in the design details.
+          </div>
+
+          <div class="whatsapp-cta">
+            <span>🟢</span>
+            We’ll open WhatsApp to <strong>+91 63839 86061</strong> with this message when you submit.
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Contact</div>
+          <h2 class="section-title">Visit our shop or message us</h2>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-contact">
+            <span class="label">Address</span>
+            <div>
+              First Floor, No. 21, New Iyyanar Koil Street,<br/>
+              Kuyavarpalayam, Puducherry – 605 013.
+            </div>
+          </div>
+          <div class="footer-contact">
+            <span class="label">Call / WhatsApp</span>
+            <a href="https://wa.me/916383986061" target="_blank" rel="noopener">
+              +91 63839 86061
+            </a>
+            <span class="label">Email</span>
+            <a href="mailto:featherarts28@gmail.com">featherarts28@gmail.com</a>
+          </div>
+          <div class="footer-contact footer-right">
+            <span class="label">Instagram</span>
+            <a href="https://instagram.com/feather_arts_06" target="_blank" rel="noopener">
+              @feather_arts_06
+            </a>
+            <div style="margin-top:6px;">
+              © Feather Arts – The Art of Perfect Printing.
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </section>
+</main>
+
+<!-- Floating WhatsApp -->
+<div class="floating-whatsapp">
+  <button onclick="scrollToOrder()">
+    <span>💬</span>
+    Order on WhatsApp
+  </button>
+</div>
+
+<script>
+  // MOBILE MENU
+  const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  function toggleMobileMenu() {
+    mobileMenu.classList.toggle('open');
+  }
+
+  mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+  // SCROLL TO ORDER
+  function scrollToOrder() {
+    const orderSection = document.getElementById('order');
+    if (orderSection) {
+      orderSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  }
+
+  // SERVICE CARD CLICK -> SELECT DROPDOWN
+  const serviceCards = document.querySelectorAll('.service-card');
+  const serviceSelect = document.getElementById('service');
+
+  serviceCards.forEach(card => {
+    card.addEventListener('click', () => {
+      const value = card.getAttribute('data-service');
+      if (!value) return;
+      for (const option of serviceSelect.options) {
+        if (option.text.includes(value)) {
+          option.selected = true;
+          updateSummary();
+          scrollToOrder();
+          break;
+        }
+      }
+    });
+  });
+
+  // ORDER SUMMARY GENERATION
+  const orderForm = document.getElementById('orderForm');
+  const summaryBox = document.getElementById('summaryBox');
+
+  function getRadioValue(name) {
+    const radios = document.querySelectorAll(`input[name="${name}"]`);
+    for (const r of radios) {
+      if (r.checked) return r.value;
+    }
+    return '';
+  }
+
+  function updateSummary() {
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const contactPref = getRadioValue('contactPref');
+    const service = serviceSelect.value;
+    const quantity = document.getElementById('quantity').value.trim();
+    const size = document.getElementById('size').value.trim();
+    const deadline = document.getElementById('deadline').value.trim();
+    const delivery = getRadioValue('delivery');
+    const address = document.getElementById('address').value.trim();
+    const design = document.getElementById('design').value.trim();
+    const files = document.getElementById('files').value.trim();
+
+    if (!name && !phone && !service && !design) {
+      summaryBox.innerHTML =
+        '<span class="order-summary-placeholder">Fill the form on the left to see your order summary here.</span>';
+      return;
+    }
+
+    let lines = [];
+
+    if (name) lines.push(`Name: ${name}`);
+    if (phone) lines.push(`Phone / WhatsApp: ${phone}`);
+    if (email) lines.push(`Email: ${email}`);
+    if (contactPref) lines.push(`Preferred contact: ${contactPref}`);
+    lines.push('');
+    if (service) lines.push(`Service: ${service}`);
+    if (quantity) lines.push(`Quantity: ${quantity}`);
+    if (size) lines.push(`Size / Variant: ${size}`);
+    if (deadline) lines.push(`Required on: ${deadline}`);
+    lines.push(`Delivery option: ${delivery || 'Pickup at shop'}`);
+    if (address) lines.push(`Delivery address: ${address}`);
+    lines.push('');
+    if (design) lines.push(`Design / Text details:\n${design}`);
+    if (files) lines.push(`Photos / Reference: ${files}`);
+
+    lines.push('');
+    lines.push('— Sent from Feather Arts online order form.');
+
+    summaryBox.textContent = lines.join('\n');
+  }
+
+  orderForm.addEventListener('input', updateSummary);
+  orderForm.addEventListener('change', updateSummary);
+
+  // VALIDATION + WHATSAPP OPEN
+  orderForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    // Clear previous errors
+    ['nameError', 'phoneError', 'serviceError', 'quantityError', 'designError', 'termsError']
+      .forEach(id => document.getElementById(id).classList.remove('error-visible'));
+
+    let hasError = false;
+
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.replace(/\D/g, '');
+    const service = document.getElementById('service').value;
+    const quantity = document.getElementById('quantity').value.trim();
+    const design = document.getElementById('design').value.trim();
+    const terms = document.getElementById('terms').checked;
+
+    if (!name) {
+      document.getElementById('nameError').classList.add('error-visible');
+      hasError = true;
+    }
+
+    if (!phone || phone.length < 10) {
+      document.getElementById('phoneError').classList.add('error-visible');
+      hasError = true;
+    }
+
+    if (!service) {
+      document.getElementById('serviceError').classList.add('error-visible');
+      hasError = true;
+    }
+
+    if (!quantity || Number(quantity) <= 0) {
+      document.getElementById('quantityError').classList.add('error-visible');
+      hasError = true;
+    }
+
+    if (!design) {
+      document.getElementById('designError').classList.add('error-visible');
+      hasError = true;
+    }
+
+    if (!terms) {
+      document.getElementById('termsError').classList.add('error-visible');
+      hasError = true;
+    }
+
+    if (hasError) {
+      summaryBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+
+    updateSummary();
+    const message = summaryBox.textContent;
+
+    // WhatsApp number (change to your number if needed)
+    const whatsappNumber = '916383986061'; // 91 + 6383986061
+
+    const url = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(message);
+    window.open(url, '_blank');
+  });
+</script>
+</body>
+</html>
